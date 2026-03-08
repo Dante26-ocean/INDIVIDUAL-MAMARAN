@@ -1,0 +1,54 @@
+.table-container{
+  max-height: 400px;
+  overflow-y: auto;
+  margin-top: 20px;
+}
+
+.orders-table{
+  width: 70%;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 10px;
+}
+
+.orders-table th{
+  background:#4e2919;
+  color:white;
+  padding:12px;
+  text-align:left;
+  position: sticky;
+  top:0;
+}
+
+.orders-table td{
+  padding:12px;
+  border-bottom:1px solid #ddd;
+}
+.container{
+    position: absolute;
+    margin-left: 8%;
+    margin-top: -2%;
+}
+
+.delete-btn{
+    background-color: rgb(220, 0, 10);
+    color: #E7F0FA;
+    width: 70px;
+    border-radius: 15px;
+}
+
+.checkout-btn{
+    color: black;
+    background-color: white;
+    width: 80px;
+    font-size: 17px;
+    border-radius: 10px;
+    text-align: center;
+    margin-top: 37%;
+    margin-left: 12%;
+}
+
+.checkout-btn:active{
+    background-color: green;
+    color: white;
+}    

@@ -1,0 +1,21 @@
+<h2>Recent Orders</h2>
+<div class="container">
+    <div class="table-container">
+    <table class="orders-table">
+        <thead>
+        <tr>
+            <th>#</th>
+            <th>Product</th>
+            <th>Price</th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr *ngFor="let item of orderHistory; let i = index">
+            <td>{{i + 1}}</td>
+            <td>{{item.name}}</td>
+            <td>₱{{item.price}}</td>
+        </tr>
+        </tbody>
+    </table>
+    </div>
+</div>

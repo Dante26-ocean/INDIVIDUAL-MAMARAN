@@ -1,0 +1,52 @@
+<div class="topBar">
+    
+    <nav>
+         <div class="left">
+            <div class="logoTop">
+                <img src="logo.png">
+            </div>
+            <h4>Steak House</h4>
+        </div>
+
+        <div class="right">   
+            <a routerLink="/top-seller" routerLinkActive="active">Top Seller</a>
+            <a routerLink="/profile" routerLinkActive="active">Top Seller</a>
+            <a href="#" (click)="logout($event)" routerLinkActive="active">Log-out</a>
+            <div>
+                <button class="btn btn-warning">
+                    <i style="font-size:20px;"class="pi pi-cart-plus"></i>
+                    <div style="font-size:10px;" class="badge bg-success">1</div>
+                </button>
+            </div>
+        </div>
+    </nav>
+</div>
+
+<div class="layout">
+    <div class="main-Side">
+        <aside class="sideBar">
+            <nav>
+                <a routerLink="/my-order" routerLinkActive="active">My Orders</a>
+                <a routerLink="/order-history" routerLinkActive="active">Recent Orders</a>
+                <a routerLink="/product-list" routerLinkActive="active">Products</a>
+            </nav>
+        </aside>
+    </div>
+
+    <div class="content">
+        <router-outlet></router-outlet>
+    </div>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+

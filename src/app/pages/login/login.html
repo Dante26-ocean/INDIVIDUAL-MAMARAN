@@ -1,0 +1,21 @@
+<div class="login-bg">
+    <div class="login-bg2">
+        <div class="Login-H">
+            <h3>Login</h3>
+        </div>
+
+        
+
+        <div>
+            <form (ngSubmit)="Login()">
+                <div class="container">
+                    <h4 class="login-H">Email</h4>
+                    <input type="text" class="username-input" [(ngModel)]="username" name="username" placeholder="Email">
+                    <h4 class="login-H">Password</h4>
+                    <input type="password" class="password-input" [(ngModel)]="password" name="password" placeholder="password"><br>
+                    <button type="submit" class="login-B">Login</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>

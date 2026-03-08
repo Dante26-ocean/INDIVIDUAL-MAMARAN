@@ -1,0 +1,66 @@
+.login-bg{
+    height: 100vh;
+    background: url("/login.jpg") ;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.login-bg2{
+   width: 320px;
+   height: 280px;
+   text-align: center; 
+   padding-left: 0;
+   position: absolute;
+   left: 38%;
+   top: 25%;
+   border-radius: 28px;
+   background: transparent;
+   backdrop-filter: blur(10px);
+   box-shadow: 0 0 20px black;
+}
+
+.username-input{
+    width: 80%;
+    margin: 5px;    
+    border: 1px solid #FFFFFF;
+    border-radius: 28px;
+    border-color: #000000;
+    padding: 10px;
+    margin-bottom: 5px;
+}
+
+.password-input{
+    width: 80%;
+    margin: 5px;    
+    border: 1px solid #FFFFFF;
+    border-radius: 28px;
+    border-color: #000000;
+    padding: 10px;
+    margin-bottom: 12%;
+}
+
+.login-B{
+    width: 80%;
+    margin: 5px;    
+    border: 1px solid #FFFFFF;
+    border-radius: 28px;
+    border-color: #000000;
+    padding: 3px;
+    margin-bottom: 5px;
+    font-size: 20px;
+    background-color: teal;
+    font-family: 'Times New Roman', Times, serif;
+    font: bold;
+}
+
+.login-B:hover{
+    background-color: darkcyan;
+}
+
+.login-H{
+    text-align: left;
+    margin-left:39px;
+    font-size: 14px;
+}
+

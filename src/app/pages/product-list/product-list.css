@@ -1,0 +1,129 @@
+.card{
+  width:320px;
+  background:white;
+  border-radius:25px;
+  overflow:hidden;
+  box-shadow:0 10px 20px rgba(0,0,0,0.2);
+  font-family:Arial;
+  margin-left: 20px;
+}
+
+.card-image{
+  height:230px;
+  background-image: url('https://justcook.butcherbox.com/wp-content/uploads/2019/11/Perfect-Pan-Seared-Ribeye-Steak.jpg');
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  padding:15px;
+  color:white;
+}
+
+.card-text{
+  position:absolute;
+  bottom:15px;
+  font-weight:900;
+  font: bolder;
+}
+
+.card-text h2{
+  margin:0;
+}
+
+.card-text p{
+  margin:0;
+  font-size:12px;
+}
+
+.card-info{
+  display:flex;
+  justify-content:space-between;
+  padding:15px;
+  font-size:12px;
+}
+
+.button{
+  width:85%;
+  margin:0 auto 15px auto;
+  display:block;
+  padding:10px;
+  border:none;
+  border-radius:20px;
+  background:#f1f1f1;
+  cursor:pointer;
+}
+
+.card2{
+    width:320px;
+    background:white;
+    border-radius:25px;
+    overflow:hidden;
+    box-shadow:0 10px 20px rgba(0,0,0,0.2);
+    font-family:Arial;
+    margin-left: 35%;
+    margin-top: -32.5%;
+
+}
+
+.card-image2{
+  height:230px;
+  background-image: url('https://popmenucloud.com/cdn-cgi/image/width%3D2880%2Cheight%3D2880%2Cfit%3Dscale-down%2Cformat%3Dauto%2Cquality%3D60/dbmchysf/1292d3cb-1272-42ca-8c72-22f90b0da818.jpg');
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  padding:15px;
+  color:white;
+}
+
+
+
+.card3{
+    width:320px;
+    background:white;
+    border-radius:25px;
+    overflow:hidden;
+    box-shadow:0 10px 20px rgba(0,0,0,0.2);
+    font-family:Arial;
+    margin-left: 68%;
+    margin-top: -32.5%;
+
+}
+
+.card-image3{
+  height:230px;
+  background-image: url('https://gordonramsaymeals.com/wp-content/uploads/2025/11/close_up_photograph_of_finished_gordon_ramsay_beef_resultat-3-1170x1170.jpg');
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  padding:15px;
+  color:white;
+}
+
+
+.cart-item{
+  display:flex;
+  justify-content:space-between;
+  width:300px;
+  padding:10px;
+  background:white;
+  margin-top:10px;
+  border-radius:10px;
+}
+
+.button{
+  padding: 10px 20px;
+  font-size: 16px;
+  background-color: #E7F0FA;
+  color: black;
+  border: none;
+  border-color: 2px solid black;
+  box-shadow:0 30px 40px rgba(0,0,0,0.2);
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.1s, opacity 20s;
+}
+
+
+.button:active{
+  background-color: green;
+  opacity: 0;
+}

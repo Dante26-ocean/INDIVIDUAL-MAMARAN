@@ -1,0 +1,72 @@
+.logoTop img{
+    width: 50px;
+    height: 50px;
+}
+
+.topBar nav{
+    height: 50px;
+    background-color: #E7F0FA;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 30px;
+
+    box-shadow: 0 0 20px black;
+    width: 100%;
+    border-radius: 30px;
+   
+}
+
+.topBar nav a{
+    text-decoration: none;
+    color: #b53932;
+    font: bold
+}
+
+
+.sideBar {
+  width: 200px;
+  background-color: #4e2919;
+  padding-top: 20px;
+  height: 100%;
+}
+
+
+.sideBar nav a {
+  display: block;
+  padding: 12px 20px;
+  color: white;
+  text-decoration: none;
+  font-size: 18px;
+}
+
+.sideBar nav a:hover{
+    background-color: #5d3013;
+}
+
+
+
+.layout{
+  height: calc(100vh - 60px);
+  display: flex;
+  flex-direction: row;
+  margin-top: 10px;
+}
+
+
+.content {
+  flex: 1;
+  padding: 20px;
+  background-color: #E7F0FA;
+}
+
+.left{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.right{
+    display: flex;
+    gap: 30px;
+}
